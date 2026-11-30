@@ -104,7 +104,7 @@ Abra o terminal na pasta principal do projeto e execute:
 mvn clean compile
 ```
 
-### Executando um programa
+### Executando um programa pelo terminal
 
 Depois de compilar, execute o comando abaixo informando o arquivo `.lua` desejado:
 
@@ -113,6 +113,20 @@ java -cp target/classes com.mycompany.minilua.compiler.MiniluaCompiler programas
 ```
 
 O compilador apresentará as etapas realizadas e, ao final, exibirá o resultado da execução.
+
+### Executando pelo Apache NetBeans (via Arguments)
+
+Também é possível executar e testar os arquivos `.lua` diretamente pela interface do Apache NetBeans sem precisar digitar comandos no terminal:
+
+1. Clique com o botão direito sobre o projeto na aba **Projects** e selecione **Properties**.
+2. No menu lateral esquerdo, acesse a categoria **Run**.
+3. No campo **Arguments**, informe o caminho relativo do programa desejado:
+   ```text
+   programas/exemplo.lua
+   ```
+4. Clique em **OK** e execute o projeto pressionando **F6** (ou clicando em **Run Project**).
+
+> **Dica:** Você pode criar perfis diferentes em **Configuration > New...** (por exemplo, `Exemplo`, `Fatorial` e `EntradaUsuario`), cada um apontando para o seu respectivo arquivo `.lua` em **Arguments**, permitindo alternar rapidamente entre os programas pela barra superior da IDE. Caso adapte o método `main` para iterar sobre `args`, também é possível informar múltiplos arquivos separados por espaço (ex.: `programas/exemplo.lua programas/fatorial.lua`).
 
 ### Programas disponíveis
 
@@ -124,9 +138,9 @@ Na pasta `programas`, estão disponíveis três exemplos:
 | `fatorial.lua` | Utilização de repetição com `while` e operações matemáticas. |
 | `entrada_usuario.lua` | Leitura de um número com `read()` e utilização de `if/else`. |
 
-Para executar outro exemplo, basta substituir o nome do arquivo no comando.
+Para executar outro exemplo, basta substituir o nome do arquivo no comando ou no campo **Arguments**.
 
-**Observação:** o programa `entrada_usuario.lua` precisa receber um número pelo teclado. Por isso, recomenda-se executá-lo em um terminal que permita entrada de dados, como o PowerShell.
+**Observação:** o programa `entrada_usuario.lua` precisa receber um número pelo teclado. Por isso, recomenda-se executá-lo em um terminal que permita entrada de dados, como o PowerShell ou o console integrado da IDE.
 
 ## Testes
 
