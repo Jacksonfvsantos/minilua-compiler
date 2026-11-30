@@ -126,8 +126,6 @@ Também é possível executar e testar os arquivos `.lua` diretamente pela inter
    ```
 4. Clique em **OK** e execute o projeto pressionando **F6** (ou clicando em **Run Project**).
 
-> **Dica:** Você pode criar perfis diferentes em **Configuration > New...** (por exemplo, `Exemplo`, `Fatorial` e `EntradaUsuario`), cada um apontando para o seu respectivo arquivo `.lua` em **Arguments**, permitindo alternar rapidamente entre os programas pela barra superior da IDE. Caso adapte o método `main` para iterar sobre `args`, também é possível informar múltiplos arquivos separados por espaço (ex.: `programas/exemplo.lua programas/fatorial.lua`).
-
 ### Programas disponíveis
 
 Na pasta `programas`, estão disponíveis três exemplos:
